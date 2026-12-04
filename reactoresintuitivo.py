@@ -33,12 +33,12 @@ PALETA = {
 }
 
 st.markdown("""
+<style>
 /* Oculta los botones de la esquina superior derecha (GitHub, Share, estrella y lápiz) */
 [data-testid="stToolbarActions"],
 .stAppDeployButton {
     display: none !important;
 }
-<style>
     /* Encabezado principal vibrante y amigable */
     .hero-box {
         padding: 1.4rem 1.8rem;
